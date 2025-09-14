@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace HCS_Scaffolded_Entities.Models;
+
+public partial class PainRatingImage
+{
+    public int PainRatingId { get; set; }
+
+    public byte[]? Image { get; set; }
+
+    public DateTime LastModified { get; set; }
+
+    public virtual PainRating PainRating { get; set; } = null!;
+}

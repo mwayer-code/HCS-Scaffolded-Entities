@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace HCS_Scaffolded_Entities.Models;
+
+public partial class AlertType
+{
+    public int AlertId { get; set; }
+
+    public string Name { get; set; } = null!;
+
+    public string? Description { get; set; }
+
+    public DateTime LastModified { get; set; }
+
+    public virtual ICollection<PatientAlert> PatientAlerts { get; set; } = new List<PatientAlert>();
+}
